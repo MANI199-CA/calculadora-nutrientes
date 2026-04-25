@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTADOR DE CALORIAS</title>
+    <link href="style.css" rel="stylesheet">
+    </link>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <th class="cabeceras">datos guia</th>
+            <th class="cabeceras">ingresa tus datos</th>
+            <th class="cabeceras">mensaje</th>
+        </tr>
+        <tr>
+            <td id="guia_calorias" class="guia_datos">Calorias max 2200kcal</td>
+            <td><input type="number" id="ingreso_calorias" class="ingreso_datos" placeholder="ingresa CALORIAS" ></td>
+            <td id="mensaje_calorias" class="mensajes"></td>
+            <td><button class="botones_agregar" onclick="calcularNutrientes('calorias')">agregar</button></td>
+        </tr>
+        <tr>
+            <td id="guia_azucar" class="guia_datos">Azucar añadidas max 30g</td>
+            <td><input type="number" id="ingreso_azucarAñadidas" class="ingreso_datos"
+                    placeholder="ingresa Azucar añadidas"></td>
+            <td id="mensaje_azucarAñadidas" class="mensajes"></td>
+            <td><button class="botones_agregar" onclick="calcularNutrientes('azucarAñadidas')">agregar</button></td>
+        </tr>
+        <tr>
+            <td id="guia_grasas_saturadas" class="guia_datos">Grasas saturadas max 20g</td>
+            <td><input type="number" id="ingreso_grasasSaturadas" class="ingreso_datos"
+                    placeholder="ingresa Grasas saturadas"></td>
+            <td id="mensaje_grasasSaturadas" class="mensajes"></td>
+            <td><button class="botones_agregar" onclick="calcularNutrientes('grasasSaturadas')">agregar</button></td>
+        </tr>
+        <tr>
+            <td id="guia_sodio" class="guia_datos">sodio menos 2300mg</td>
+            <td><input type="number" id="ingreso_sodio" class="ingreso_datos" placeholder="ingresa sodio"></td>
+            <td id="mensaje_sodio" class="mensajes"></td>
+            <td><button class="botones_agregar" onclick="calcularNutrientes('sodio')">agregar</button></td>
+        </tr>
+        <tr>
+            <td id="guia_colesterol" class="guia_datos">Colesterol menos 300mg</td>
+            <td><input type="number" id="ingreso_colesterol" class="ingreso_datos" placeholder="ingresa colesterol">
+            </td>
+            <td id="mensaje_colesterol" class="mensajes"></td>
+            <td><button class="botones_agregar"  onclick="calcularNutrientes('colesterol')">agregar</button></td>
+        </tr>
+    </table>
+    <div id="contenedor_button"><button id="borrar"> borrar datos </button></div>
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
